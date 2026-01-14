@@ -27,7 +27,6 @@ form {
   flex-direction: column;
   font-size: 16px;
 
-
   p {
     font-size: inherit;
     margin-top: 0;
@@ -40,21 +39,46 @@ form {
   margin-top: 10px;
   margin-bottom: 10px;
   line-height: 30px;
-  font-size: inherit
-  
+  font-size: inherit;
 }
-
 
 .text-input:focus {
-  outline: none
+  outline: none;
 }
 
-.form-button {
+.filled-button {
   width: 28%;
   align-self: flex-end;
   padding: 8px;
   background-color: #5738c8;
   border-radius: 3px;
+  border: 2px solid transparent;
+  color: #fff;
+}
+
+.filled-button:hover,
+.filled-button:focus {
+  background-color: #fff;
+  color: #5738c8;
+  border: 2px solid #5738c8;
+}
+
+.outlined-button {
+  width: 28%;
+  align-self: flex-end;
+  padding: 8px;
+  background-color: #fff;
+  border: 2px solid #5738c8;
+  border-radius: 3px;
+  color: #5738c8;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  font-weight: bold;
+}
+
+.outlined-button:hover,
+.outlined-button:focus {
+  background-color: #5738c8;
   color: #fff;
 }
 
@@ -76,8 +100,8 @@ form {
 }
 
 .navbar-link:hover {
-    color: rgb(164, 164, 161);
-  }
+  color: rgb(164, 164, 161);
+}
 
 .navbar-item-focused {
   text-decoration: underline #fff;
@@ -108,7 +132,10 @@ main {
   border-radius: 10px;
   border-width: 1px;
   box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
-  padding: 20px 30px;
+  padding: 20px 6%;
+
+  display: flex;
+  flex-direction: column;
 }
 
 .row {
@@ -118,6 +145,24 @@ main {
 
 .tower-bridge-img {
   max-width: 100%;
+}
+
+/* results */
+
+.results-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0px;
+  align-items: center;
+}
+
+.results-item {
+  width: 100%;
+  padding: 0 15px;
+  background-color: #eeeeee;
+  border-radius: 5px;
 }
 
 /* footer */
